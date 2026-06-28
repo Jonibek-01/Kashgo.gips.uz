@@ -1,0 +1,1210 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kashpo.gips.uz — Qo'lda yasalgan gips dekor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,500&family=Mulish:wght@400;500;600;700;800&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    /* ========== BARCHA CSS AVVALGIDEK, SLIDER UCHUN QO'SHIMCHA ========== */
+    :root{
+      --cream:#F3ECE2; --paper:#FBF7EF; --ink:#3B332B; --ink-soft:#6B5F52;
+      --clay:#B6664A; --clay-deep:#9B4F36; --lilac:#AE9AC6; --lilac-soft:#E3DBEC;
+      --sand:#DCCDB1; --kraft:#CDA876; --kraft-deep:#A9824F;
+      --shadow: 0 18px 40px -20px rgba(59,51,43,0.35);
+    }
+    *{box-sizing:border-box;}
+    html{scroll-behavior:smooth;}
+    body{margin:0;background:var(--cream);color:var(--ink);font-family:'Mulish',sans-serif;font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;}
+    h1,h2,h3,.serif{font-family:'Lora',serif;}
+    img,svg{display:block;max-width:100%;}
+    a{color:inherit;text-decoration:none;}
+    button{font-family:inherit;}
+    .wrap{max-width:1180px;margin:0 auto;padding:0 28px;}
+    .eyebrow{font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.72rem;color:var(--clay-deep);}
+    body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:1;opacity:.5;background-image:radial-gradient(circle at 1px 1px, rgba(59,51,43,0.045) 1px, transparent 0);background-size:14px 14px;}
+
+    /* ========== HEADER ========== */
+    header.site{position:sticky;top:0;z-index:50;background:rgba(243,236,226,0.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--sand);}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 28px;max-width:1180px;margin:0 auto;}
+    .logo{display:flex;align-items:center;gap:10px;font-family:'Lora',serif;font-weight:600;font-size:1.18rem;}
+    .logo-mark{width:42px;height:42px;border-radius:50%;overflow:hidden;flex-shrink:0;}
+    .logo-mark img{width:100%;height:100%;object-fit:cover;}
+    nav.links{display:flex;gap:30px;}
+    nav.links a{font-weight:600;font-size:.93rem;color:var(--ink-soft);position:relative;padding:4px 0;transition:color .25s;}
+    nav.links a::after{content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;background:var(--clay);transition:width .3s;}
+    nav.links a:hover{color:var(--ink);}
+    nav.links a:hover::after{width:100%;}
+    .nav-right{display:flex;align-items:center;gap:14px;}
+    .lang-toggle{display:flex;border:1.5px solid var(--sand);border-radius:30px;overflow:hidden;font-weight:700;font-size:.78rem;letter-spacing:.04em;}
+    .lang-toggle button{border:none;background:transparent;padding:7px 14px;cursor:pointer;color:var(--ink-soft);font-weight:700;transition:.25s;}
+    .lang-toggle button.active{background:var(--clay);color:#fff;}
+    .burger{display:none;background:none;border:none;cursor:pointer;padding:6px;}
+    .burger span{display:block;width:22px;height:2px;background:var(--ink);margin:5px 0;border-radius:2px;}
+    .mobile-menu{display:none;flex-direction:column;gap:2px;padding:8px 28px 18px;border-top:1px solid var(--sand);}
+    .mobile-menu a{padding:10px 0;font-weight:700;border-bottom:1px dashed var(--sand);color:var(--ink-soft);}
+    .mobile-menu.open{display:flex;}
+
+    /* ========== HERO ========== */
+    .hero{padding:70px 0 56px;position:relative;overflow:hidden;}
+    .hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:54px;align-items:center;position:relative;z-index:2;}
+    .hero h1{font-size:2.8rem;line-height:1.14;margin:18px 0 22px;font-weight:600;}
+    .hero h1 em{font-style:italic;color:var(--clay-deep);font-weight:500;}
+    .hero p.lead{color:var(--ink-soft);font-size:1.06rem;max-width:480px;margin-bottom:30px;}
+    .btn-row{display:flex;gap:14px;flex-wrap:wrap;}
+    .btn{display:inline-flex;align-items:center;gap:8px;padding:14px 26px;border-radius:40px;font-weight:700;font-size:.93rem;cursor:pointer;border:1.5px solid transparent;transition:transform .25s, box-shadow .25s;}
+    .btn-clay{background:var(--clay);color:#fff;box-shadow:var(--shadow);}
+    .btn-clay:hover{transform:translateY(-2px);}
+    .btn-outline{border-color:var(--ink);color:var(--ink);}
+    .btn-outline:hover{background:var(--ink);color:var(--cream);}
+    .hero-art{position:relative;height:420px;}
+    .blob{position:absolute;overflow:hidden;display:flex;border-radius:50% 45% 55% 50%/55% 50% 50% 45%;background:var(--paper);border:1px solid var(--sand);box-shadow:var(--shadow);width:330px;height:330px;left:50%;top:50%;transform:translate(-50%,-50%);}
+    .blob img{width:100%;height:100%;object-fit:cover;}
+    .hero-art svg{position:absolute;}
+    .ico-sprig{width:110px;right:10%;bottom:4%;color:var(--clay);filter:drop-shadow(0 8px 14px rgba(59,51,43,.15));}
+    .tag{position:absolute;left:6%;bottom:8%;background:var(--kraft);color:#3B2E1D;padding:14px 18px 16px;border-radius:4px;font-family:'Caveat',cursive;font-size:1.5rem;transform:rotate(-6deg);box-shadow:var(--shadow);border:1px solid var(--kraft-deep);}
+    .tag::before{content:"";position:absolute;top:-7px;left:18px;width:10px;height:10px;border-radius:50%;background:var(--cream);border:2px solid var(--kraft-deep);}
+    .tag small{display:block;font-weight:700;font-size:.62rem;letter-spacing:.08em;text-transform:uppercase;opacity:.75;}
+
+    .section{padding:80px 0;}
+    .section-head{max-width:620px;margin-bottom:40px;}
+    .section-head h2{font-size:2.05rem;font-weight:600;margin:14px 0 14px;}
+    .section-head p{color:var(--ink-soft);font-size:1.02rem;}
+
+    /* ========== STORY ========== */
+    .story{background:var(--paper);border-top:1px solid var(--sand);border-bottom:1px solid var(--sand);}
+    .story .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:60px;align-items:center;}
+    .story-art{aspect-ratio:1/1;overflow:hidden;border-radius:50% 45% 55% 50%/55% 50% 50% 45%;border:1px solid var(--sand);}
+    .story-art img{width:100%;height:100%;object-fit:cover;}
+    .story h2{font-size:2rem;font-weight:600;margin-bottom:18px;}
+    .story p{color:var(--ink-soft);margin-bottom:16px;max-width:560px;}
+    .signature{font-family:'Caveat',cursive;font-size:1.7rem;color:var(--clay-deep);margin-top:18px;}
+
+    /* ========== CATEGORY TABS ========== */
+    .cat-tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:30px;}
+    .cat-tab{padding:10px 22px;border-radius:30px;border:1.5px solid var(--sand);background:var(--paper);font-weight:700;font-size:.9rem;color:var(--ink-soft);cursor:pointer;transition:.25s;}
+    .cat-tab.active{background:var(--ink);color:var(--cream);border-color:var(--ink);}
+    .cat-tab:hover:not(.active){border-color:var(--clay);color:var(--ink);}
+
+    /* ========== CAROUSEL ========== */
+    .carousel-wrap{position:relative;}
+    .carousel{
+      display:flex;gap:22px;
+      overflow-x:auto;
+      scroll-snap-type:x mandatory;
+      padding-bottom:14px;
+      scrollbar-width:thin;
+      scrollbar-color:var(--sand) transparent;
+      cursor:grab;
+      user-select:none;
+      -webkit-overflow-scrolling:touch;
+    }
+    .carousel.is-dragging{cursor:grabbing;}
+    .carousel::-webkit-scrollbar{height:6px;}
+    .carousel::-webkit-scrollbar-thumb{background:var(--sand);border-radius:10px;}
+
+    /* ========== CARD ========== */
+    .card{
+      scroll-snap-align:start;
+      flex:0 0 260px;
+      background:var(--paper);
+      border:1px solid var(--sand);
+      border-radius:14px;
+      overflow:hidden;
+      transition:transform .3s, box-shadow .3s;
+      cursor:pointer;
+      display:flex;
+      flex-direction:column;
+    }
+    .card:hover{transform:translateY(-6px);box-shadow:var(--shadow);}
+    .card-art{
+      height:190px;
+      position:relative;
+      overflow:hidden;
+      background:linear-gradient(160deg, var(--lilac-soft), var(--cream));
+      display:flex;
+      align-items:center;
+      justify-content:center;
+    }
+    .card-art .slider-container{
+      width:100%;
+      height:100%;
+      position:relative;
+      overflow:hidden;
+    }
+    .card-art .slider-container img,
+    .card-art .slider-container video{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      display:block;
+      transition:opacity .3s;
+    }
+    .card-art .slider-btn{
+      position:absolute;
+      top:50%;
+      transform:translateY(-50%);
+      background:rgba(0,0,0,0.4);
+      color:#fff;
+      border:none;
+      width:28px;
+      height:28px;
+      border-radius:50%;
+      cursor:pointer;
+      font-size:1rem;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      z-index:2;
+      transition:background .25s;
+    }
+    .card-art .slider-btn:hover{background:rgba(0,0,0,0.7);}
+    .card-art .slider-btn.prev{left:6px;}
+    .card-art .slider-btn.next{right:6px;}
+    .card-art .dots{
+      position:absolute;
+      bottom:8px;
+      left:50%;
+      transform:translateX(-50%);
+      display:flex;
+      gap:5px;
+      z-index:2;
+    }
+    .card-art .dots span{
+      width:6px;
+      height:6px;
+      border-radius:50%;
+      background:rgba(255,255,255,0.5);
+      transition:background .3s;
+    }
+    .card-art .dots span.active{background:#fff;}
+
+    .card-art .placeholder{
+      width:100%;
+      height:100%;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      background:linear-gradient(135deg, #e0d6c8, #c9bbaa);
+      color:var(--ink-soft);
+      font-size:.9rem;
+      font-weight:600;
+      text-align:center;
+      padding:10px;
+    }
+    .play-badge{position:absolute;right:10px;bottom:10px;width:30px;height:30px;border-radius:50%;background:rgba(59,51,43,.55);color:#fff;display:flex;align-items:center;justify-content:center;font-size:.8rem;z-index:2;}
+    .card-body{padding:18px 18px 20px;flex:1;display:flex;flex-direction:column;}
+    .card-body h3{font-size:1.04rem;font-weight:600;margin:0 0 6px;}
+    .card-body p{font-size:.85rem;color:var(--ink-soft);flex:1;margin-bottom:10px;}
+    .card-stats{display:flex;gap:14px;font-size:.82rem;color:var(--ink-soft);margin-bottom:10px;flex-wrap:wrap;}
+    .price-tag{align-self:flex-start;background:var(--kraft);color:#3B2E1D;font-family:'Caveat',cursive;font-size:1.22rem;font-weight:700;padding:5px 13px;border-radius:3px;transform:rotate(-3deg);border:1px solid var(--kraft-deep);}
+    .price-tag.ask{background:transparent;border:1.5px dashed var(--clay);color:var(--clay-deep);transform:rotate(0);}
+    .carousel-nav{display:flex;justify-content:flex-end;gap:10px;margin-top:6px;}
+    .nav-btn{width:38px;height:38px;border-radius:50%;border:1.5px solid var(--sand);background:var(--paper);color:var(--ink);cursor:pointer;font-size:1rem;transition:.25s;}
+    .nav-btn:hover{background:var(--ink);color:var(--cream);border-color:var(--ink);}
+    .card-note{font-size:.78rem;color:var(--ink-soft);margin-top:18px;}
+
+    /* ========== "Barchasi" card ========== */
+    .card.see-all-card{
+      border:2px dashed var(--clay);
+      background:linear-gradient(160deg,var(--cream),var(--lilac-soft));
+      align-items:center;
+      justify-content:center;
+      min-height:300px;
+      gap:14px;
+      text-align:center;
+    }
+    .card.see-all-card .see-all-icon{
+      width:56px;height:56px;border-radius:50%;
+      background:var(--clay);color:#fff;
+      display:flex;align-items:center;justify-content:center;
+      font-size:1.6rem;font-weight:700;
+      box-shadow:0 8px 24px rgba(182,102,74,0.35);
+    }
+    .card.see-all-card h3{font-size:1.1rem;color:var(--clay-deep);margin:0;}
+    .card.see-all-card p{font-size:.85rem;color:var(--ink-soft);margin:0;}
+
+    /* ========== GRID OVERLAY ========== */
+    .grid-overlay{
+      position:fixed;inset:0;z-index:300;
+      background:var(--cream);
+      overflow-y:auto;
+      display:none;
+      flex-direction:column;
+    }
+    .grid-overlay.open{display:flex;}
+    .grid-overlay-header{
+      position:sticky;top:0;z-index:10;
+      background:rgba(243,236,226,0.95);
+      backdrop-filter:blur(8px);
+      border-bottom:1px solid var(--sand);
+      padding:16px 28px;
+      display:flex;align-items:center;justify-content:space-between;
+    }
+    .grid-overlay-header h2{font-size:1.3rem;margin:0;font-family:'Lora',serif;}
+    .overlay-close{background:none;border:1.5px solid var(--sand);border-radius:50%;width:40px;height:40px;cursor:pointer;font-size:1.1rem;color:var(--ink);display:flex;align-items:center;justify-content:center;transition:.2s;}
+    .overlay-close:hover{background:var(--ink);color:var(--cream);}
+    .grid-overlay-body{padding:28px;}
+    .full-grid{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:22px;
+      max-width:1000px;
+      margin:0 auto;
+    }
+    .full-grid .card{cursor:pointer;}
+
+    /* ========== MODAL ========== */
+    .modal-overlay{position:fixed;inset:0;background:rgba(40,33,26,0.72);display:none;align-items:center;justify-content:center;z-index:400;padding:20px;}
+    .modal-overlay.open{display:flex;}
+    .modal-box{background:var(--paper);border-radius:18px;max-width:760px;width:100%;max-height:88vh;overflow:auto;display:grid;grid-template-columns:1fr;position:relative;box-shadow:var(--shadow);}
+    @media(min-width:700px){.modal-box{grid-template-columns:1fr 1fr;}}
+    .modal-media{background:#000;display:flex;align-items:center;justify-content:center;min-height:260px;}
+    .modal-media img, .modal-media video{width:100%;height:100%;object-fit:cover;max-height:88vh;}
+    .modal-info{padding:30px 28px;display:flex;flex-direction:column;}
+    .modal-info h3{font-size:1.4rem;margin:0 0 12px;}
+    .modal-info p{color:var(--ink-soft);font-size:.96rem;margin-bottom:20px;}
+    .modal-close{position:absolute;top:12px;right:12px;width:36px;height:36px;border-radius:50%;background:rgba(0,0,0,0.5);color:#fff;border:none;cursor:pointer;font-size:1.1rem;z-index:2;}
+
+    /* ========== PROCESS ========== */
+    .process{background:var(--ink);color:var(--cream);border-radius:28px;}
+    .process .wrap{padding:64px 28px;}
+    .process .section-head h2{color:var(--cream);}
+    .process .section-head p{color:#C8BDAE;}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;}
+    .step{padding:26px 22px;border:1px solid rgba(255,255,255,0.14);border-radius:16px;background:rgba(255,255,255,0.03);}
+    .step .num{font-family:'Lora',serif;font-style:italic;font-size:2.2rem;color:var(--lilac);margin-bottom:10px;display:block;}
+    .step h3{font-size:1.08rem;margin:0 0 8px;font-weight:600;}
+    .step p{color:#C8BDAE;font-size:.9rem;margin:0;}
+
+    /* ========== TESTIMONIALS ========== */
+    .testimonials-wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start;}
+    .testimonials-text{text-align:left;}
+    .testimonials-text .section-head{margin-bottom:24px;}
+    .unboxing-block{background:var(--paper);border:1px solid var(--sand);border-radius:20px;overflow:hidden;box-shadow:var(--shadow);cursor:pointer;transition:transform .3s, box-shadow .3s;}
+    .unboxing-block:hover{transform:translateY(-4px);box-shadow:0 28px 60px -20px rgba(59,51,43,0.4);}
+    .unboxing-video{
+      position:relative;
+      width:100%;
+      height:0;
+      padding-bottom:100%;
+      background:#000;
+      overflow:hidden;
+    }
+    .unboxing-video video{
+      position:absolute;
+      top:0; left:0;
+      width:100%; height:100%;
+      object-fit:cover;
+      display:block;
+    }
+    .unboxing-label{
+      position:absolute;bottom:14px;left:14px;
+      background:rgba(40,33,26,0.72);color:#fff;
+      font-family:'Caveat',cursive;font-size:1.1rem;
+      padding:6px 14px;border-radius:30px;
+      backdrop-filter:blur(4px);
+      z-index:2;
+    }
+    .unboxing-info{padding:18px 20px;}
+    .unboxing-info h4{font-family:'Lora',serif;font-size:1rem;margin:0 0 6px;}
+    .unboxing-info p{font-size:.85rem;color:var(--ink-soft);margin:0;}
+
+    /* ========== LOCATION ========== */
+    .location-section{padding:80px 0;background:var(--paper);border-top:1px solid var(--sand);}
+    .location-inner{
+      display:grid;grid-template-columns:1fr 1.2fr;gap:48px;align-items:center;
+    }
+    .location-text .eyebrow{margin-bottom:10px;display:block;}
+    .location-text h2{font-size:2rem;font-weight:600;margin:0 0 16px;}
+    .location-text p{color:var(--ink-soft);margin-bottom:24px;max-width:420px;}
+    .location-map-links{display:flex;gap:12px;flex-wrap:wrap;}
+    .location-map-links a{
+      display:inline-flex;align-items:center;gap:8px;
+      padding:13px 22px;border-radius:40px;font-weight:700;font-size:.9rem;
+      border:1.5px solid var(--sand);background:var(--cream);color:var(--ink);
+      transition:.25s;
+    }
+    .location-map-links a:hover{background:var(--clay);color:#fff;border-color:var(--clay);}
+    .location-map-links a svg{width:16px;height:16px;flex-shrink:0;}
+
+    .location-map-card{
+      background:var(--cream);
+      border:1px solid var(--sand);
+      border-radius:24px;
+      overflow:hidden;
+      box-shadow:var(--shadow);
+      cursor:pointer;
+      transition:transform .3s,box-shadow .3s;
+      position:relative;
+    }
+    .location-map-card:hover{transform:translateY(-4px);box-shadow:0 28px 60px -20px rgba(59,51,43,0.4);}
+    .map-visual{
+      height:240px;
+      background:linear-gradient(135deg, #e8dfd0 0%, #d4c9b8 50%, #c9bbaa 100%);
+      position:relative;
+      display:flex;align-items:center;justify-content:center;
+      overflow:hidden;
+    }
+    .map-visual::before{
+      content:"";
+      position:absolute;inset:0;
+      background:
+        repeating-linear-gradient(0deg, transparent, transparent 38px, rgba(0,0,0,0.05) 38px, rgba(0,0,0,0.05) 40px),
+        repeating-linear-gradient(90deg, transparent, transparent 58px, rgba(0,0,0,0.05) 58px, rgba(0,0,0,0.05) 60px);
+    }
+    .map-road-h{position:absolute;left:0;right:0;height:12px;background:rgba(255,255,255,0.55);border-radius:6px;}
+    .map-road-v{position:absolute;top:0;bottom:0;width:12px;background:rgba(255,255,255,0.55);border-radius:6px;}
+    .map-pin-big{
+      position:relative;z-index:2;
+      display:flex;flex-direction:column;align-items:center;
+      filter:drop-shadow(0 8px 18px rgba(59,51,43,0.35));
+    }
+    .map-pin-big .pin-head{
+      width:52px;height:52px;border-radius:50% 50% 50% 0;
+      transform:rotate(-45deg);
+      background:var(--clay);
+      border:4px solid #fff;
+      display:flex;align-items:center;justify-content:center;
+      animation:bobPin 2.4s ease-in-out infinite;
+    }
+    .map-pin-big .pin-head span{
+      transform:rotate(45deg);
+      color:#fff;font-size:1.1rem;
+    }
+    .map-pin-big .pin-shadow{
+      width:18px;height:6px;
+      border-radius:50%;
+      background:rgba(0,0,0,0.2);
+      margin-top:4px;
+    }
+    .pin-pulse{
+      position:absolute;top:50%;left:50%;
+      transform:translate(-50%,-50%);
+      width:80px;height:80px;border-radius:50%;
+      background:rgba(182,102,74,0.2);
+      animation:pulseRing 2.2s ease-out infinite;
+      z-index:1;
+    }
+    .pin-pulse2{animation-delay:.6s;}
+    @keyframes pulseRing{0%{transform:translate(-50%,-50%) scale(.4);opacity:.9;}100%{transform:translate(-50%,-50%) scale(1.8);opacity:0;}}
+    @keyframes bobPin{0%,100%{transform:translateY(0) rotate(-45deg);}50%{transform:translateY(-8px) rotate(-45deg);}}
+
+    .map-info-strip{
+      padding:20px 24px;
+      display:flex;align-items:center;justify-content:space-between;gap:14px;
+      border-top:1px solid var(--sand);
+    }
+    .map-info-strip .loc-address{font-weight:700;font-size:.98rem;}
+    .map-info-strip .loc-hint{font-size:.8rem;color:var(--ink-soft);}
+    .map-open-btn{
+      flex-shrink:0;
+      background:var(--clay);color:#fff;
+      border:none;border-radius:30px;
+      padding:10px 18px;font-weight:700;font-size:.82rem;cursor:pointer;
+      transition:.25s;font-family:inherit;
+      white-space:nowrap;
+    }
+    .map-open-btn:hover{background:var(--clay-deep);}
+
+    /* ========== CTA ========== */
+    .cta{text-align:center;padding:84px 0;}
+    .cta h2{font-size:2.25rem;font-weight:600;max-width:640px;margin:0 auto 18px;}
+    .cta p{color:var(--ink-soft);max-width:520px;margin:0 auto 32px;}
+    .cta .btn-row{justify-content:center;}
+
+    /* ========== FOOTER ========== */
+    footer.site{background:var(--paper);border-top:1px solid var(--sand);padding:46px 0 30px;}
+    .foot-grid{display:flex;justify-content:space-between;flex-wrap:wrap;gap:30px;margin-bottom:30px;}
+    .foot-col h4{font-family:'Lora',serif;font-size:1rem;margin:0 0 12px;}
+    .foot-col p, .foot-col a{display:block;color:var(--ink-soft);font-size:.9rem;margin-bottom:8px;}
+    .foot-col a:hover{color:var(--clay-deep);}
+    .foot-bottom{border-top:1px solid var(--sand);padding-top:20px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;color:var(--ink-soft);font-size:.82rem;}
+
+    /* ========== RESPONSIVE ========== */
+    @media (max-width:860px){
+      nav.links{display:none;} .burger{display:block;}
+      .hero .wrap{grid-template-columns:1fr;} .hero-art{height:300px;order:-1;} .hero h1{font-size:2.1rem;}
+      .story .wrap{grid-template-columns:1fr;} .story-art{max-width:280px;margin:0 auto;}
+      .steps{grid-template-columns:1fr;} .section{padding:56px 0;}
+      .testimonials-wrap{grid-template-columns:1fr;}
+      .location-inner{grid-template-columns:1fr;}
+      .full-grid{grid-template-columns:repeat(2,1fr);}
+    }
+    @media (max-width:540px){
+      .full-grid{grid-template-columns:1fr;}
+      .grid-overlay-body{padding:16px;}
+    }
+    @media (prefers-reduced-motion: reduce){*{transition:none !important;scroll-behavior:auto !important;} .pin-pulse,.pin-pulse2,.pin-head{animation:none !important;}}
+  </style>
+</head>
+<body>
+
+<!-- ========== HEADER ========== -->
+<header class="site">
+  <div class="nav">
+    <div class="logo"><span class="logo-mark"><img src="media/logo.png" alt="Kashpo.gips.uz"></span> Kashpo.gips.uz</div>
+    <nav class="links">
+      <a href="#hero" data-i18n="nav_home">Bosh sahifa</a>
+      <a href="#catalog" data-i18n="nav_catalog">Katalog</a>
+      <a href="#story" data-i18n="nav_about">Biz haqimizda</a>
+      <a href="#contact" data-i18n="nav_contact">Bog'lanish</a>
+    </nav>
+    <div class="nav-right">
+      <div class="lang-toggle">
+        <button class="active" data-lang="uz">UZ</button>
+        <button data-lang="ru">RU</button>
+      </div>
+      <button class="burger" id="burgerBtn" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#hero" data-i18n="nav_home">Bosh sahifa</a>
+    <a href="#catalog" data-i18n="nav_catalog">Katalog</a>
+    <a href="#story" data-i18n="nav_about">Biz haqimizda</a>
+    <a href="#contact" data-i18n="nav_contact">Bog'lanish</a>
+  </div>
+</header>
+
+<main>
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="hero">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow" data-i18n="hero_eyebrow">Toshkent · Qo'lda yasalgan</span>
+        <h1 data-i18n="hero_title">Har bir buyum — <em>qo'l mehnati va sevgi</em> bilan tayyorlanadi</h1>
+        <p class="lead" data-i18n="hero_lead">Gips kashpo, qo'lda yasalgan shamlar va aromasashe to'plamlari. O'zingiz uchun ham, eng yaqin insoningizga sovg'a sifatida ham — uyga issiqlik olib keladigan dekorlar.</p>
+        <div class="btn-row">
+          <a class="btn btn-clay" href="https://t.me/Kashpo_gips" target="_blank" rel="noopener"><span data-i18n="btn_telegram">Telegram orqali buyurtma</span></a>
+          <a class="btn btn-outline" href="https://www.instagram.com/kashpo.gips.uz" target="_blank" rel="noopener"><span data-i18n="btn_instagram">Instagram'da ko'rish</span></a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="blob"><img src="media/gift_box.jpg" alt="Kashpo.gips.uz sovg'a to'plami"></div>
+        <svg class="ico-sprig" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <path d="M50 95 C48 60 52 40 50 5"/><path d="M50 70 C40 62 32 60 24 64"/><path d="M50 55 C60 47 68 45 76 48"/><path d="M50 35 C42 28 36 26 28 28"/><circle cx="50" cy="8" r="5"/>
+        </svg>
+        <div class="tag"><small data-i18n="tag_label">Hozir</small><span data-i18n="tag_text">sotuvda ✓</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== STORY ========== -->
+  <section class="story section" id="story">
+    <div class="wrap">
+      <div class="story-art"><img src="media/process.jpg" alt="Qo'lda yasash jarayoni"></div>
+      <div>
+        <span class="eyebrow" data-i18n="story_eyebrow">Bizning hikoyamiz</span>
+        <h2 data-i18n="story_title">Qo'l ishi — bu shoshilmaslikni anglatadi</h2>
+        <p data-i18n="story_p1">Kashpo.gips.uz — Toshkentda joylashgan kichik gips ustaxonasi. Har bir kashpo, sham va aromasashe to'plami qo'lda quyiladi, bo'yaladi va sizga yetib borguncha ehtiyotkorlik bilan o'raladi.</p>
+        <p data-i18n="story_p2">Biz katta seriyalarda emas, kichik partiyalarda ishlaymiz — shu sababli har bir buyum o'ziga xos bo'lib qoladi. Maqsadimiz: uyingizga issiqlik va xotirjamlik olib kelishi.</p>
+        <span class="signature" data-i18n="story_signature">— Kristina, ustaxona asoschisi</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CATALOG ========== -->
+  <section class="section" id="catalog">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow" data-i18n="cat_eyebrow">Katalog</span>
+        <h2 data-i18n="cat_title">Tanlash sizning qo'lingizda</h2>
+        <p data-i18n="cat_lead">Bo'limni tanlang, kartochkani bosing — batafsil ma'lumot va narx ko'rinadi.</p>
+      </div>
+      <div class="cat-tabs" id="catTabs"></div>
+      <div class="carousel-wrap" id="carouselWrap">
+        <div class="carousel" id="carousel"></div>
+        <div class="carousel-nav" id="carouselNav">
+          <button class="nav-btn" id="prevBtn" aria-label="Prev">‹</button>
+          <button class="nav-btn" id="nextBtn" aria-label="Next">›</button>
+        </div>
+      </div>
+      <p class="card-note" data-i18n="cat_note">* Rang va dizayn variantlari mavjud — aniq nusxa va o'lchamlar uchun Telegram yoki Instagramga yozing.</p>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS + UNBOXING ========== -->
+  <section class="section" id="testimonials" style="background:var(--paper);border-top:1px solid var(--sand);">
+    <div class="wrap">
+      <div class="testimonials-wrap">
+        <div class="testimonials-text">
+          <div class="section-head">
+            <span class="eyebrow" data-i18n="test_eyebrow">Mijozlar fikrlari</span>
+            <h2 data-i18n="test_title">Bizning ishimiz haqida ular nima deydi</h2>
+            <p data-i18n="test_lead">Haqiqiy mijozlarning fikr-mulohazalarini Instagram sahifamizdagi "Отзывы✨" bo'limida to'liq ko'rishingiz mumkin.</p>
+          </div>
+          <a class="btn btn-clay" href="https://www.instagram.com/kashpo.gips.uz" target="_blank" rel="noopener" data-i18n="test_btn">Instagram'da ko'rish</a>
+        </div>
+
+        <!-- UNBOXING BLOCK (click to open modal) -->
+        <div class="unboxing-block" id="unboxingBlock">
+          <div class="unboxing-video">
+            <video src="media/unboxing.mp4" poster="media/gift_box.jpg" muted loop autoplay playsinline></video>
+            <span class="unboxing-label" data-i18n="unboxing_label">📦 Unboxing</span>
+          </div>
+          <div class="unboxing-info">
+            <h4 data-i18n="unboxing_title">Har biri — sovg'adek qadoqlanadi</h4>
+            <p data-i18n="unboxing_desc">Buyurtma ochilish lahzasi — lentalar va yorliqlar bilan ehtiyotkorlik bilan o'ralgan.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROCESS ========== -->
+  <section class="section">
+    <div class="wrap process">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow" style="color:var(--lilac)" data-i18n="proc_eyebrow">Qanday ishlaydi</span>
+          <h2 data-i18n="proc_title">Buyurtma berish 3 qadamda</h2>
+          <p data-i18n="proc_lead">Hammasi oddiy va tez — yozing, tasdiqlang, qabul qiling.</p>
+        </div>
+        <div class="steps">
+          <div class="step"><span class="num">1</span><h3 data-i18n="step1_t">Tanlang</h3><p data-i18n="step1_p">Katalogdan o'zingizga yoqgan to'plam yoki buyumni tanlang.</p></div>
+          <div class="step"><span class="num">2</span><h3 data-i18n="step2_t">Yozing</h3><p data-i18n="step2_p">Telegram (+998 99 444 46 65, Kristina) yoki Instagram Direct orqali xabar yozing.</p></div>
+          <div class="step"><span class="num">3</span><h3 data-i18n="step3_t">Qabul qiling</h3><p data-i18n="step3_p">Shahar ichida — Yandex/o'zi olib ketish, boshqa shaharlarga — pochta orqali butun O'zbekiston bo'ylab.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CTA ========== -->
+  <section class="cta" id="contact">
+    <div class="wrap">
+      <span class="eyebrow" data-i18n="cta_eyebrow">Sovg'a tanlashni xohlaysizmi?</span>
+      <h2 data-i18n="cta_title">Yaqininizga eng yaxshi sovg'ani biz bilan tanlang</h2>
+      <p data-i18n="cta_lead">Savollaringiz bormi yoki individual buyurtma bermoqchimisiz? Bizga yozing — har doim javob beramiz.</p>
+      <div class="btn-row">
+        <a class="btn btn-clay" href="https://t.me/Kashpo_gips" target="_blank" rel="noopener" data-i18n="btn_telegram2">Telegramga yozish</a>
+        <a class="btn btn-outline" href="https://www.instagram.com/kashpo.gips.uz" target="_blank" rel="noopener" data-i18n="btn_instagram2">Instagram</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== LOCATION ========== -->
+  <section class="location-section" id="location">
+    <div class="wrap">
+      <div class="location-inner">
+        <div class="location-text">
+          <span class="eyebrow" data-i18n="loc_eyebrow">Manzil</span>
+          <h2 data-i18n="loc_title_big">Yunusobod tumani, 17<br>Toshkent</h2>
+          <p data-i18n="loc_desc">Ustaxonamizga kelib, mahsulotlarni jonli ko'rishingiz mumkin. Oldinda qo'ng'iroq qiling yoki Telegram orqali vaqt belgilang.</p>
+          <div class="location-map-links">
+            <a href="#" id="googleMapLink" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+              <span data-i18n="loc_google">Google Maps</span>
+            </a>
+            <a href="#" id="yandexMapLink" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+              <span data-i18n="loc_yandex">Yandex Maps</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="location-map-card" id="locationCard">
+          <div class="map-visual">
+            <div class="map-road-h" style="top:40%;"></div>
+            <div class="map-road-h" style="top:72%;opacity:.5;"></div>
+            <div class="map-road-v" style="left:35%;"></div>
+            <div class="map-road-v" style="left:68%;opacity:.5;"></div>
+            <div class="pin-pulse"></div>
+            <div class="pin-pulse pin-pulse2"></div>
+            <div class="map-pin-big">
+              <div class="pin-head"><span>📍</span></div>
+              <div class="pin-shadow"></div>
+            </div>
+          </div>
+          <div class="map-info-strip">
+            <div>
+              <div class="loc-address" data-i18n="loc_title">Yunusobod tumani, 17 · Toshkent</div>
+              <div class="loc-hint" data-i18n="loc_sub">Xaritada ochish uchun bosing</div>
+            </div>
+            <button class="map-open-btn" onclick="window.open(document.getElementById('googleMapLink').href,'_blank')">
+              <span data-i18n="loc_open">Xaritada ko'rish →</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ========== FOOTER ========== -->
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-col">
+        <h4>Kashpo.gips.uz</h4>
+        <p data-i18n="foot_desc">Gips dekor | Shamlar | Aromasashe</p>
+        <p data-i18n="foot_loc">Yunusobod tumani, 17 · Toshkent</p>
+        <p>Tg: +998 99 444 46 65 (Kristina)</p>
+      </div>
+      <div class="foot-col">
+        <h4 data-i18n="foot_links">Havolalar</h4>
+        <a href="#catalog" data-i18n="nav_catalog">Katalog</a>
+        <a href="#story" data-i18n="nav_about">Biz haqimizda</a>
+        <a href="#contact" data-i18n="nav_contact">Bog'lanish</a>
+      </div>
+      <div class="foot-col">
+        <h4 data-i18n="foot_social">Ijtimoiy tarmoqlar</h4>
+        <a href="https://t.me/Kashpo_gips" target="_blank" rel="noopener">Telegram</a>
+        <a href="https://www.instagram.com/kashpo.gips.uz" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Kashpo.gips.uz</span>
+      <span data-i18n="foot_made">Har bir buyum qo'l mehnati bilan yaratilgan</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ========== MODAL ========== -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose">✕</button>
+    <div class="modal-media" id="modalMedia"></div>
+    <div class="modal-info">
+      <span class="eyebrow" id="modalCat"></span>
+      <h3 id="modalTitle"></h3>
+      <p id="modalDesc"></p>
+      <span class="price-tag" id="modalPrice" style="align-self:flex-start;"></span>
+      <div class="btn-row" style="margin-top:22px;">
+        <a class="btn btn-clay" href="https://t.me/Kashpo_gips" target="_blank" rel="noopener" data-i18n="btn_telegram2">Telegramga yozish</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ========== GRID OVERLAY ========== -->
+<div class="grid-overlay" id="gridOverlay">
+  <div class="grid-overlay-header">
+    <h2 id="gridOverlayTitle">Barcha mahsulotlar</h2>
+    <button class="overlay-close" id="gridOverlayClose">✕</button>
+  </div>
+  <div class="grid-overlay-body">
+    <div class="full-grid" id="fullGrid"></div>
+  </div>
+</div>
+
+<!-- ============================================================ JAVASCRIPT ============================================================ -->
+<script>
+/* ============================================================
+   PRODUCTS DATA – har bir kategoriyada 11 tadan
+   ============================================================ */
+const PRODUCTS = [
+  // ---------- NABORLAR (11 ta) ----------
+  { id:"nabor-tafakkur", category:"naborlar", media:["media/IMG_0893.MOV", "media/rasm1.jpg"],
+    title:{uz:"\"Tafakkur\" to'plami", ru:"Набор «Размышление»"},
+    desc:{uz:"Haykalcha + lotus shaklidagi aromasashe. Bolangiz uchun ajoyib sovg'a g'oyasi.", ru:"Статуэтка + аромасаше в форме лотоса. Отличная идея подарка для ребёнка."},
+    price:23000 },
+  { id:"nabor-lavanda", category:"naborlar", media:["media/rasm5.jpg", "media/rasm6.jpg"],
+    title:{uz:"Lavandali to'plam", ru:"Лавандовый набор"},
+    desc:{uz:"В наличии ✅", ru:"В наличии ✅"},
+    price:null },
+  { id:"nabor-bayram", category:"naborlar", media:["media/bayram_toplam.jpg", "media/gift_box.jpg"],
+    title:{uz:"Bayramga sovg'a to'plami", ru:"Праздничный набор"},
+    desc:{uz:"Vaza, sham va aromasashe — bayram uchun tayyor sovg'a qutisi.", ru:"Ваза, свеча и саше — готовый подарочный набор к празднику."},
+    price:135000 },
+  { id:"nabor-romantik", category:"naborlar", media:["media/rasm3.jpg","media/video2.MOV","media/IMG_0433.MOV"],
+    title:{uz:"Romantik to'plam", ru:"Романтический набор"},
+    desc:{uz:"Vaza, sham va quritilgan gullar — sevganingiz uchun nozik sovg'a.", ru:"Ваза, свеча и сухоцветы — нежный подарок для любимого человека."},
+    price:250000 },
+  { id:"nabor-mustaqil", category:"naborlar", media:["media/grut.jpg"],
+    title:{uz:"Mustaqil to'plam", ru:"Набор «Независимость»"},
+    desc:{uz:"Zamonaviy kashpo va dekorativ figura — o'z uslubingizni yarating.", ru:"Современное кашпо и декоративная фигурка — создайте свой стиль."},
+    price:125000 },
+  { id:"nabor-yangi-yil", category:"naborlar", media:["media/IMG_5823.MOV", "media/gift_box.jpg"],
+    title:{uz:"Yangi yil to'plami", ru:"Новогодний набор"},
+    desc:{uz:"Sham, aromasashe va bezaklar — bayram kayfiyati uchun.", ru:"Свеча, саше и украшения — для праздничного настроения."},
+    price:100000 },
+  // Qo‘shimcha 5 ta nabor
+  { id:"nabor-extra1", category:"naborlar", media:["media/rasm21.jpg"],
+    title:{uz:"Bunday to‘plam iliq minimalistik interyerdagi mukammal ko‘rinadi 🤍", ru:"Такой набор идеально смотрится в тёплом минималистичном интерьере 🤍"},
+    desc:{uz:"✨Qo‘l mehnati… Mavjud ✅", ru:"✨Ручная работа… В наличии ✅"},
+    price:205000 },
+
+  // ---------- SHAMLAR (11 ta) ----------
+  { id:"sham-farishta", category:"shamlar", media:["media/sham_farishta.jpg"],
+    title:{uz:"Sham \"Farishta\"", ru:"Свеча «Ангел»"},
+    desc:{uz:"Soya vosk asosida, Berry Mix hidi bilan, siren rangda.", ru:"На соевом воске, с ароматом Berry Mix, сиреневого цвета."},
+    price:65000 },
+  { id:"sham-gul", category:"shamlar", media:["media/IMG_9616.MOV"],
+    title:{uz:"Milliy uslubda qo'lda yasalgan sham 🤍 . Soya mumi, keramika idish, quritilgan gullar va engil hid. Quyoshli va iliq muhit yaratadi✨ . ", ru:"Свеча ручной работы в национальном стиле 🤍 ."},
+    desc:{uz:"", ru:" Соевый воск, керамическая посуда, сухоцветы и лёгкий аромат. Создаёт уют и атмосферу тепла✨ . В наличии 2штуки ✅. Маленькая:75.000сум «запах лаванда» . Большая:90.000сум «Fresh Slice”"},
+    price:90000, priceSuffix:{uz:"/ dona", ru:"/ шт"} },
+  { id:"sham-vanil", category:"shamlar", media:["media/rasm16.jpg"],
+    title:{uz:"Vanil hidi", ru:"Аромат ванили"},
+    desc:{uz:"Issiq va shirin vanil hidi — uyda qulaylik yaratadi.", ru:"Тёплый и сладкий аромат ванили — создаёт уют в доме."},
+    price:55000 },
+  { id:"sham-dolchin", category:"shamlar", media:["media/rasm17.jpg"],
+    title:{uz:"Dolchin hidi", ru:"Аромат корицы"},
+    desc:{uz:"Dolchin va apelsin notalari — qishki kechalar uchun.", ru:"Ноты корицы и апельсина — для зимних вечеров."},
+    price:58000 },
+  { id:"sham-lavanda", category:"shamlar", media:["media/rasm18.jpg"],
+    title:{uz:"Lavanda hidi", ru:"Аромат лаванды"},
+    desc:{uz:"Tinchlantiruvchi lavanda hidi — uyqu va dam olish uchun.", ru:"Успокаивающий аромат лаванды — для сна и отдыха."},
+    price:75000 },
+  { id:"sham-yalpiz", category:"shamlar", media:["media/rasm19.jpg"],
+    title:{uz:"Coffe hidi", ru:"Coffe"},
+    desc:{uz:"Tetiklantiruvchi coffe — kunduzgi energiya.", ru:"Бодрящие — дневная энергия."},
+    price:null },
+  // Qo‘shimcha 5 ta sham
+  { id:"sham-extra1", category:"shamlar", media:["media/rasm20.jpg"],
+    title:{uz:"", ru:""},
+    desc:{uz:"", ru:""},
+    price:40000 },
+  { id:"sham-extra2", category:"shamlar", media:["media/rasm23.jpg"],
+    title:{uz:"Мини-свечи в гипсовых подсвечниках ,с приятными запахами✨", ru:"Мини-свечи в гипсовых подсвечниках ,с приятными запахами✨"},
+    desc:{uz:"Shirin.", ru:"Сладкий."},
+    price:55000 },
+  { id:"sham-extra3", category:"shamlar", media:["media/IMG_0308.MOV"],
+    title:{uz:"Аромасаше для шкафчика, гардеробной и комода 🌺 . В наличии ✔️", ru:"Аромасаше для шкафчика, гардеробной и комода 🌺 . В наличии ✔️"},
+    desc:{uz:"Energetik.", ru:"Энергичный."},
+    price:35000 },
+  { id:"sham-extra4", category:"shamlar", media:["media/placeholder.jpg"],
+    title:{uz:"Yasemin hidi", ru:"Аромат жасмина"},
+    desc:{uz:"Gulli.", ru:"Цветочный."},
+    price:65000 },
+  { id:"sham-extra5", category:"shamlar", media:["media/placeholder.jpg"],
+    title:{uz:"Sandal daraxti", ru:"Аромат сандала"},
+    desc:{uz:"Tinchlantiruvchi.", ru:"Успокаивающий."},
+    price:70000 },
+
+  // ---------- DEKORLAR (11 ta) ----------
+  { id:"dekor-qora", category:"dekorlar", media:["media/rasm7.jpg", "media/rasm8.MOV", "media/rasm9.jpg"],
+    title:{uz:"Qora kashpo to'plami", ru:"Чёрный набор кашпо"},
+    desc:{uz:"Brutallik va estetika uygʻunligini sevuvchilar uchun. Har bir detali qoʻlda, gipsdan yasalgan. Istaganingizga koʻra, ichiga aromatik mum quyib, eksklyuziv sham olishingiz mumkin 🔥. Narxi: mumsiz – 80 000 soʻm 🌸, mum bilan – 125 000 soʻm.", ru:"Для тех, кто любит сочетание брутальности и эстетики. Каждая деталь — вручную, из гипса. В ней можно хранить украшения, мелочи и т.д. При желании можно залить внутрь ароматный воск и получить эксклюзивную свечу в стильной шкатулке 🔥. Цена: без воска – 80 000 сум 🌸, с воском – 125 000 сум."},
+     price: 125000,
+  priceSuffix: { uz: " soʻm (mum bilan)", ru: " сум (с воском)" }},
+  { id:"dekor-atir", category:"dekorlar", media:["media/atir_tutash.jpg"],
+    title:{uz:"Atir tutatgich ushlagichi", ru:"Подставка для благовоний"},
+    desc:{uz:"Gipsdan qo'lda yasalgan ushlagich. Har bir nusxa o'ziga xos.Har bir yuz — qo'lda ishlangan va ruhning bir qismi.Цена: 45,000сум🌸 . Маленькая 20,000сум", ru:"Подставка из гипса ручной работы. Каждая — особенная.Каждое лицо — ручная работа и частичка души.Цена: 45,000сум🌸. Маленькая 20,000сум"},
+    price:20000 },
+  { id:"dekor-bolalar", category:"dekorlar", media:["media/bolalar_boyash.jpg"],
+    title:{uz:"Bolalar uchun bo'yash to'plami", ru:"Набор для раскрашивания"},
+    desc:{uz:"Gipsdan tayyorlangan mashina, dinozavr va boshqa shakllar — bo'yash uchun ijodiy mashg'ulot.", ru:"Гипсовые фигурки — машинки, динозавры и другие формы — творческое занятие для ребёнка."},
+    price:null },
+  { id:"dekor-4", category:"dekorlar", media:["media/lavanda.jpg"],
+    title:{uz:"Lavanda kashpo", ru:"Лавандовое кашпо"},
+    desc:{uz:"Kichik o'simliklar uchun nozik kashpo, quritilgan lavanda bezagi bilan.", ru:"Изящное кашпо для мини-растений с декором из сушёной лаванды."},
+    price:null },
+  { id:"dekor-5", category:"dekorlar", media:["media/rasm10.jpg", "media/rasm13.jpg", "media/rasm11.jpg"],
+    title:{uz:"Dekor sovg'a seti", ru:"Декоративный подарочный сет"},
+    desc:{uz:"Gips bezaklari va aromasashe — uy uchun yoqimli sovg'a.", ru:"Гипсовые украшения и аромасаше — приятный подарок для дома."},
+    price:160000},
+  // Qo‘shimcha 5 ta dekor
+    { id:"dekor-extra2", category:"dekorlar", media:["media/rasm22.jpg"],
+    title:{uz:"Готовый набор для декора 🤍 . Поставили на полку и интерьер уже выглядит стильно.", ru:"Готовый набор для декора 🤍 . Поставили на полку и интерьер уже выглядит стильно."},
+    desc:{uz:"", ru:""},
+    price:190000 },
+  { id:"dekor-extra1", category:"dekorlar", media:["media/IMG_9052.MOV"],
+    title:{uz:"Rangli kashpo", ru:"Цветное кашпо"},
+    desc:{uz:"Turli ranglarda.", ru:"В разных цветах."},
+    price:null },
+
+  
+];
+
+const CATEGORIES = {
+  naborlar: {uz:"Naborlar", ru:"Наборы"},
+  dekorlar: {uz:"Dekorlar", ru:"Декор"},
+  shamlar:  {uz:"Shamlar", ru:"Свечи"}
+};
+
+let currentLang = 'uz';
+let activeCat = 'naborlar';
+
+function fmtPrice(p){ return p.toLocaleString('ru-RU').replace(/,/g,' '); }
+
+/* ===== KUNLIK RANDOM STATISTIKA ===== */
+function getDailyRandom(seed, min, max) {
+  const day = new Date().toDateString();
+  const hash = day + seed;
+  let h = 0;
+  for (let i = 0; i < hash.length; i++) {
+    h = (h * 31 + hash.charCodeAt(i)) & 0xFFFFFFFF;
+  }
+  const r = (h >>> 0) / 4294967296;
+  return Math.floor(r * (max - min + 1)) + min;
+}
+
+function getProductStats(productId) {
+  // Views: har kuni 1-3 ga oshib boradi. Baza 5 dan boshlaydi.
+  const baseViews = 5;
+  const dayOffset = getDailyRandom(productId + '_offset', 0, 30); // har mahsulot uchun boshlang'ich farq
+  const today = new Date();
+  const startDate = new Date(2026, 5, 20); // 20-iyun 2026
+  const daysPassed = Math.floor((today - startDate) / (1000 * 60 * 60 * 24));
+  const dailyGrowth = getDailyRandom(productId + '_growth', 1, 3);
+  const views = baseViews + dayOffset + daysPassed * dailyGrowth;
+  // Rating: 4.0 – 5.0 oralig‘ida (0.5 qadam)
+  const ratingRaw = getDailyRandom(productId + '_rating', 40, 50) / 10;
+  const rating = Math.round(ratingRaw * 2) / 2; // 4.0, 4.5, 5.0
+  return { views, rating };
+}
+
+/* ===== CARD MEDIA – SLIDER ===== */
+function cardMediaHTML(p){
+  const mediaList = Array.isArray(p.media) ? p.media : (p.media ? [p.media] : []);
+  if(!mediaList || mediaList.length === 0 || (mediaList.length === 1 && mediaList[0] === 'media/placeholder.jpg')){
+    return `<div class="placeholder">🖼️ Rasim mavjud emas</div>`;
+  }
+  // Slider container
+  let slidesHtml = '';
+  let firstType = 'image';
+  mediaList.forEach((src, idx) => {
+    const isVideo = src.match(/\.(mp4|mov|webm)$/i);
+    const tag = isVideo ? 'video' : 'img';
+    const attrs = isVideo ? ' muted loop autoplay playsinline' : ' loading="lazy"';
+    slidesHtml += `<div class="slide" data-index="${idx}" style="display:${idx===0?'block':'none'};width:100%;height:100%;">
+      <${tag} src="${src}" ${attrs} style="width:100%;height:100%;object-fit:cover;">
+    </div>`;
+    if(idx === 0 && isVideo) firstType = 'video';
+  });
+  const dotsHtml = mediaList.map((_, idx) => `<span class="${idx===0?'active':''}" data-index="${idx}"></span>`).join('');
+  const showArrows = mediaList.length > 1;
+  return `
+    <div class="slider-container" data-total="${mediaList.length}">
+      ${slidesHtml}
+      ${showArrows ? `<button class="slider-btn prev" data-dir="-1">‹</button><button class="slider-btn next" data-dir="1">›</button>` : ''}
+      <div class="dots">${dotsHtml}</div>
+      ${firstType === 'video' ? '<span class="play-badge">▶</span>' : ''}
+    </div>
+  `;
+}
+
+/* ===== BUILD CARD ===== */
+function buildCard(p, clickFn){
+  const stats = getProductStats(p.id);
+  const card = document.createElement('div');
+  card.className = 'card';
+  card.innerHTML = `
+    <div class="card-art">${cardMediaHTML(p)}</div>
+    <div class="card-body">
+      <h3>${p.title[currentLang]}</h3>
+      <p>${p.desc[currentLang]}</p>
+      <div class="card-stats">
+        <span>👁️ ${stats.views}</span>
+        <span>⭐ ${stats.rating}</span>
+      </div>
+      ${makePriceHTML(p)}
+    </div>`;
+  card.addEventListener('click', clickFn);
+  // Slider eventlarini biriktirish
+  setTimeout(() => {
+    const container = card.querySelector('.slider-container');
+    if(container){
+      const slides = container.querySelectorAll('.slide');
+      const dots = container.querySelectorAll('.dots span');
+      let current = 0;
+      const total = slides.length;
+      if(total <= 1) return;
+      const prevBtn = container.querySelector('.slider-btn.prev');
+      const nextBtn = container.querySelector('.slider-btn.next');
+      const goTo = (idx) => {
+        slides.forEach((s, i) => s.style.display = i === idx ? 'block' : 'none');
+        dots.forEach((d, i) => d.classList.toggle('active', i === idx));
+        current = idx;
+      };
+      if(prevBtn) prevBtn.addEventListener('click', (e) => { e.stopPropagation(); goTo((current - 1 + total) % total); });
+      if(nextBtn) nextBtn.addEventListener('click', (e) => { e.stopPropagation(); goTo((current + 1) % total); });
+      dots.forEach((d, i) => d.addEventListener('click', (e) => { e.stopPropagation(); goTo(i); }));
+    }
+  }, 0);
+  return card;
+}
+
+function makePriceHTML(p){
+  const sumWord = currentLang === 'uz' ? "so'm" : "сум";
+  const askWord = currentLang === 'uz' ? "Narxini so'rang" : "Узнать цену";
+  if(p.price === null) return `<span class="price-tag ask">${askWord}</span>`;
+  const suffix = p.priceSuffix ? ' ' + p.priceSuffix[currentLang] : ' ' + sumWord;
+  return `<span class="price-tag">${fmtPrice(p.price)}${suffix}</span>`;
+}
+
+/* ===== RENDER TABS ===== */
+function renderTabs(){
+  const tabWrap = document.getElementById('catTabs');
+  tabWrap.innerHTML = '';
+  Object.keys(CATEGORIES).forEach(key=>{
+    const btn = document.createElement('button');
+    btn.className = 'cat-tab' + (key===activeCat ? ' active' : '');
+    btn.textContent = CATEGORIES[key][currentLang];
+    btn.addEventListener('click', ()=>{ activeCat = key; renderTabs(); renderCarousel(); });
+    tabWrap.appendChild(btn);
+  });
+}
+
+/* ===== RENDER CAROUSEL ===== */
+function renderCarousel(){
+  const allProducts = PRODUCTS.filter(p => p.category === activeCat);
+  const displayedProducts = allProducts.slice(0, 6);
+  const carousel = document.getElementById('carousel');
+  const navEl = document.getElementById('carouselNav');
+
+  carousel.innerHTML = '';
+  carousel.classList.remove('grid-view-inline');
+
+  displayedProducts.forEach(p => {
+    carousel.appendChild(buildCard(p, () => openModal(p)));
+  });
+
+  const seeAll = document.createElement('div');
+  seeAll.className = 'card see-all-card';
+  const allLabel = currentLang === 'uz' ? 'Barchasi' : 'Все';
+  const allSub = currentLang === 'uz' ? `${allProducts.length} ta mahsulot` : `${allProducts.length} товаров`;
+  seeAll.innerHTML = `
+    <div class="see-all-icon">+</div>
+    <h3>${allLabel}</h3>
+    <p>${allSub}</p>
+  `;
+  seeAll.addEventListener('click', () => openGridOverlay(activeCat));
+  carousel.appendChild(seeAll);
+
+  carousel.style.justifyContent = 'flex-start';
+  navEl.style.display = 'flex';
+  startAutoScroll();
+}
+
+/* ===== GRID OVERLAY ===== */
+function openGridOverlay(category){
+  const overlay = document.getElementById('gridOverlay');
+  const grid = document.getElementById('fullGrid');
+  const titleEl = document.getElementById('gridOverlayTitle');
+  const catName = CATEGORIES[category] ? CATEGORIES[category][currentLang] : '';
+  titleEl.textContent = currentLang === 'uz' ? `Barcha ${catName.toLowerCase()}` : `Все ${catName.toLowerCase()}`;
+
+  grid.innerHTML = '';
+  PRODUCTS.filter(p => p.category === category).forEach(p => {
+    grid.appendChild(buildCard(p, () => openModal(p)));
+  });
+  overlay.classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+document.getElementById('gridOverlayClose').addEventListener('click', ()=>{
+  document.getElementById('gridOverlay').classList.remove('open');
+  document.body.style.overflow = '';
+});
+
+/* ===== MODAL ===== */
+function openModal(p){
+  const overlay = document.getElementById('modalOverlay');
+  const mediaBox = document.getElementById('modalMedia');
+  const mediaList = Array.isArray(p.media) ? p.media : (p.media ? [p.media] : []);
+  if(mediaList.length && mediaList[0] !== 'media/placeholder.jpg'){
+    const src = mediaList[0];
+    const isVideo = src.match(/\.(mp4|mov|webm)$/i);
+    if(isVideo){
+      mediaBox.innerHTML = `<video src="${src}" controls autoplay muted loop playsinline style="width:100%;height:100%;object-fit:cover;"></video>`;
+    } else {
+      mediaBox.innerHTML = `<img src="${src}" alt="" style="width:100%;height:100%;object-fit:cover;" onerror="this.parentElement.innerHTML='<div style=\\'color:#fff;font-size:1.2rem;padding:20px;\\'>🖼️ Rasim topilmadi</div>';">`;
+    }
+  } else {
+    mediaBox.innerHTML = `<div style="color:#fff;font-size:1.2rem;padding:20px;">🖼️ Rasim mavjud emas</div>`;
+  }
+  document.getElementById('modalCat').textContent = CATEGORIES[p.category] ? CATEGORIES[p.category][currentLang] : '';
+  document.getElementById('modalTitle').textContent = p.title[currentLang];
+  document.getElementById('modalDesc').textContent = p.desc[currentLang];
+  const priceEl = document.getElementById('modalPrice');
+  const sumWord = currentLang === 'uz' ? "so'm" : "сум";
+  const askWord = currentLang === 'uz' ? "Narxini so'rang" : "Узнать цену";
+  if(p.price === null){
+    priceEl.textContent = askWord; priceEl.className = 'price-tag ask';
+  } else {
+    const suffix = p.priceSuffix ? ' ' + p.priceSuffix[currentLang] : ' ' + sumWord;
+    priceEl.textContent = fmtPrice(p.price) + suffix; priceEl.className = 'price-tag';
+  }
+  overlay.classList.add('open');
+}
+function closeModal(){
+  document.getElementById('modalOverlay').classList.remove('open');
+  document.getElementById('modalMedia').innerHTML = '';
+}
+document.getElementById('modalClose').addEventListener('click', closeModal);
+document.getElementById('modalOverlay').addEventListener('click', (e)=>{ if(e.target.id==='modalOverlay') closeModal(); });
+
+/* ===== UNBOXING VIDEO MODAL ===== */
+document.getElementById('unboxingBlock').addEventListener('click', function(){
+  const overlay = document.getElementById('modalOverlay');
+  const mediaBox = document.getElementById('modalMedia');
+  mediaBox.innerHTML = `<video src="media/unboxing.mp4" poster="media/gift_box.jpg" controls autoplay muted loop playsinline style="width:100%;height:100%;object-fit:cover;"></video>`;
+  document.getElementById('modalCat').textContent = '';
+  document.getElementById('modalTitle').textContent = '📦 Unboxing';
+  document.getElementById('modalDesc').textContent = 'Buyurtma ochilish lahzasi — lentalar va yorliqlar bilan ehtiyotkorlik bilan o\'ralgan.';
+  document.getElementById('modalPrice').textContent = '';
+  document.getElementById('modalPrice').className = 'price-tag';
+  overlay.classList.add('open');
+});
+
+/* ===== CAROUSEL DRAG & SCROLL ===== */
+(function(){
+  const el = document.getElementById('carousel');
+  let isDown = false, startX, scrollLeft;
+  el.addEventListener('mousedown', e=>{
+    isDown = true; el.classList.add('is-dragging');
+    startX = e.pageX - el.offsetLeft; scrollLeft = el.scrollLeft;
+  });
+  el.addEventListener('mouseleave', ()=>{ isDown=false; el.classList.remove('is-dragging'); });
+  el.addEventListener('mouseup', ()=>{ isDown=false; el.classList.remove('is-dragging'); });
+  el.addEventListener('mousemove', e=>{
+    if(!isDown) return; e.preventDefault();
+    const x = e.pageX - el.offsetLeft;
+    const walk = (x - startX) * 1.4;
+    el.scrollLeft = scrollLeft - walk;
+  });
+})();
+
+document.getElementById('prevBtn').addEventListener('click', ()=>{
+  document.getElementById('carousel').scrollBy({left:-290, behavior:'smooth'});
+});
+document.getElementById('nextBtn').addEventListener('click', ()=>{
+  document.getElementById('carousel').scrollBy({left:290, behavior:'smooth'});
+});
+
+/* ===== LOCATION LINKS ===== */
+const mapQuery = "Tashkent, Yunusobod, 17";
+document.getElementById('googleMapLink').href = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(mapQuery);
+document.getElementById('yandexMapLink').href = "https://yandex.com/maps/?text=" + encodeURIComponent(mapQuery);
+document.getElementById('locationCard').addEventListener('click', (e)=>{
+  if(e.target.tagName === 'A' || e.target.tagName === 'BUTTON') return;
+  window.open(document.getElementById('googleMapLink').href, '_blank');
+});
+
+/* ===== I18N ===== */
+const dict = {
+  uz: {
+    nav_home:"Bosh sahifa", nav_catalog:"Katalog", nav_about:"Biz haqimizda", nav_contact:"Bog'lanish",
+    hero_eyebrow:"Toshkent · Qo'lda yasalgan",
+    hero_title:"Har bir buyum — <em>qo'l mehnati va sevgi</em> bilan tayyorlanadi",
+    hero_lead:"Gips kashpo, qo'lda yasalgan shamlar va aromasashe to'plamlari. O'zingiz uchun ham, eng yaqin insoningizga sovg'a sifatida ham — uyga issiqlik olib keladigan dekorlar.",
+    btn_telegram:"Telegram orqali buyurtma", btn_instagram:"Instagram'da ko'rish",
+    tag_label:"Hozir", tag_text:"sotuvda ✓",
+    story_eyebrow:"Bizning hikoyamiz", story_title:"Qo'l ishi — bu shoshilmaslikni anglatadi",
+    story_p1:"Kashpo.gips.uz — Toshkentda joylashgan kichik gips ustaxonasi. Har bir kashpo, sham va aromasashe to'plami qo'lda quyiladi, bo'yaladi va sizga yetib borguncha ehtiyotkorlik bilan o'raladi.",
+    story_p2:"Biz katta seriyalarda emas, kichik partiyalarda ishlaymiz — shu sababli har bir buyum o'ziga xos bo'lib qoladi. Maqsadimiz: uyingizga issiqlik va xotirjamlik olib kelishi.",
+    story_signature:"— Kristina, ustaxona asoschisi",
+    cat_eyebrow:"Katalog", cat_title:"Tanlash sizning qo'lingizda",
+    cat_lead:"Bo'limni tanlang, kartochkani bosing — batafsil ma'lumot va narx ko'rinadi.",
+    cat_note:"* Rang va dizayn variantlari mavjud — aniq nusxa va o'lchamlar uchun Telegram yoki Instagramga yozing.",
+    test_eyebrow:"Mijozlar fikrlari", test_title:"Bizning ishimiz haqida ular nima deydi",
+    test_lead:"Haqiqiy mijozlarning fikr-mulohazalarini Instagram sahifamizdagi \"Отзывы✨\" bo'limida to'liq ko'rishingiz mumkin.",
+    test_btn:"Instagram'da ko'rish",
+    unboxing_label:"📦 Unboxing",
+    unboxing_title:"Har biri — sovg'adek qadoqlanadi",
+    unboxing_desc:"Buyurtma ochilish lahzasi — lentalar va yorliqlar bilan ehtiyotkorlik bilan o'ralgan.",
+    proc_eyebrow:"Qanday ishlaydi", proc_title:"Buyurtma berish 3 qadamda", proc_lead:"Hammasi oddiy va tez — yozing, tasdiqlang, qabul qiling.",
+    step1_t:"Tanlang", step1_p:"Katalogdan o'zingizga yoqgan to'plam yoki buyumni tanlang.",
+    step2_t:"Yozing", step2_p:"Telegram (+998 99 444 46 65, Kristina) yoki Instagram Direct orqali xabar yozing.",
+    step3_t:"Qabul qiling", step3_p:"Shahar ichida — Yandex/o'zi olib ketish, boshqa shaharlarga — pochta orqali butun O'zbekiston bo'ylab.",
+    cta_eyebrow:"Sovg'a tanlashni xohlaysizmi?", cta_title:"Yaqininizga eng yaxshi sovg'ani biz bilan tanlang",
+    cta_lead:"Savollaringiz bormi yoki individual buyurtma bermoqchimisiz? Bizga yozing — har doim javob beramiz.",
+    btn_telegram2:"Telegramga yozish", btn_instagram2:"Instagram",
+    loc_eyebrow:"Manzil",
+    loc_title_big:"Yunusobod tumani, 17<br>Toshkent",
+    loc_desc:"Ustaxonamizga kelib, mahsulotlarni jonli ko'rishingiz mumkin. Oldinda qo'ng'iroq qiling yoki Telegram orqali vaqt belgilang.",
+    loc_title:"Yunusobod tumani, 17 · Toshkent", loc_sub:"Xaritada ochish uchun bosing",
+    loc_google:"Google Maps", loc_yandex:"Yandex Maps", loc_open:"Xaritada ko'rish →",
+    foot_desc:"Gips dekor | Shamlar | Aromasashe", foot_loc:"Yunusobod tumani, 17 · Toshkent",
+    foot_links:"Havolalar", foot_social:"Ijtimoiy tarmoqlar", foot_made:"Har bir buyum qo'l mehnati bilan yaratilgan"
+  },
+  ru: {
+    nav_home:"Главная", nav_catalog:"Каталог", nav_about:"О нас", nav_contact:"Контакты",
+    hero_eyebrow:"Ташкент · Сделано вручную",
+    hero_title:"Каждое изделие создаётся <em>вручную и с любовью</em>",
+    hero_lead:"Гипсовые кашпо, свечи ручной работы и наборы ароматических саше. Для себя или в подарок близким — декор, который приносит тепло в дом.",
+    btn_telegram:"Заказать в Telegram", btn_instagram:"Смотреть в Instagram",
+    tag_label:"Сейчас", tag_text:"в наличии ✓",
+    story_eyebrow:"Наша история", story_title:"Ручная работа — значит не торопиться",
+    story_p1:"Kashpo.gips.uz — небольшая гипсовая мастерская в Ташкенте. Каждое кашпо, свеча и набор саше отливаются и раскрашиваются вручную, а затем бережно упаковываются перед отправкой.",
+    story_p2:"Мы работаем не крупными партиями, а небольшими — поэтому каждое изделие остаётся особенным. Наша цель — принести тепло и спокойствие в ваш дом.",
+    story_signature:"— Кристина, основательница мастерской",
+    cat_eyebrow:"Каталог", cat_title:"Выбор за вами",
+    cat_lead:"Выберите раздел, нажмите на карточку — появится подробная информация и цена.",
+    cat_note:"* Доступны разные цвета и варианты — для точной модели пишите в Telegram или Instagram.",
+    test_eyebrow:"Отзывы клиентов", test_title:"Что говорят о нашей работе",
+    test_lead:"Реальные отзывы клиентов можно посмотреть полностью в разделе «Отзывы✨» на нашей странице в Instagram.",
+    test_btn:"Смотреть в Instagram",
+    unboxing_label:"📦 Анбоксинг",
+    unboxing_title:"Каждый заказ упаковывается как подарок",
+    unboxing_desc:"Момент открытия заказа — каждое изделие бережно упаковывается с лентами и бирками.",
+    proc_eyebrow:"Как это работает", proc_title:"Заказ в 3 шага", proc_lead:"Всё просто и быстро — напишите, подтвердите, получите.",
+    step1_t:"Выберите", step1_p:"Выберите понравившийся набор или изделие из каталога.",
+    step2_t:"Напишите", step2_p:"Напишите в Telegram (+998 99 444 46 65, Кристина) или Instagram Direct.",
+    step3_t:"Получите", step3_p:"По городу — Яндекс/самовывоз, в другие города — почтой по всему Узбекистану.",
+    cta_eyebrow:"Хотите выбрать подарок?", cta_title:"Выберите лучший подарок для близких вместе с нами",
+    cta_lead:"Остались вопросы или хотите индивидуальный заказ? Напишите нам — мы всегда отвечаем.",
+    btn_telegram2:"Написать в Telegram", btn_instagram2:"Instagram",
+    loc_eyebrow:"Адрес",
+    loc_title_big:"Юнусабадский район, 17<br>Ташкент",
+    loc_desc:"Вы можете приехать в мастерскую и посмотреть изделия лично. Позвоните заранее или запишитесь через Telegram.",
+    loc_title:"Юнусабадский район, 17 · Ташкент", loc_sub:"Нажмите, чтобы открыть карту",
+    loc_google:"Google Карты", loc_yandex:"Яндекс Карты", loc_open:"Открыть на карте →",
+    foot_desc:"Гипсовый декор | Свечи | Аромасаше", foot_loc:"Юнусабадский район, 17 · Ташкент",
+    foot_links:"Ссылки", foot_social:"Соцсети", foot_made:"Каждое изделие создано вручную"
+  }
+};
+
+function setLang(lang){
+  currentLang = lang;
+  document.documentElement.lang = lang;
+  document.querySelectorAll('[data-i18n]').forEach(el=>{
+    const key = el.getAttribute('data-i18n');
+    if(dict[lang] && dict[lang][key] !== undefined){ el.innerHTML = dict[lang][key]; }
+  });
+  document.querySelectorAll('.lang-toggle button').forEach(b=>{
+    b.classList.toggle('active', b.dataset.lang === lang);
+  });
+  renderTabs();
+  renderCarousel();
+}
+
+document.querySelectorAll('.lang-toggle button').forEach(b=>{
+  b.addEventListener('click', ()=> setLang(b.dataset.lang));
+});
+
+document.getElementById('burgerBtn').addEventListener('click', ()=>{
+  document.getElementById('mobileMenu').classList.toggle('open');
+});
+
+/* ===== AVTOMATIK KARUSEL ===== */
+let autoInterval;
+
+function startAutoScroll() {
+  const carousel = document.getElementById('carousel');
+  if (!carousel) return;
+  if (carousel.scrollWidth <= carousel.clientWidth) {
+    stopAutoScroll();
+    return;
+  }
+  stopAutoScroll();
+  autoInterval = setInterval(() => {
+    const maxScroll = carousel.scrollWidth - carousel.clientWidth;
+    if (carousel.scrollLeft >= maxScroll - 5) {
+      carousel.scrollTo({ left: 0, behavior: 'smooth' });
+    } else {
+      carousel.scrollBy({ left: 280, behavior: 'smooth' });
+    }
+  }, 3000);
+}
+
+function stopAutoScroll() {
+  if (autoInterval) {
+    clearInterval(autoInterval);
+    autoInterval = null;
+  }
+}
+
+document.addEventListener('DOMContentLoaded', function() {
+  const carouselEl = document.getElementById('carousel');
+  if (carouselEl) {
+    carouselEl.addEventListener('mouseenter', stopAutoScroll);
+    carouselEl.addEventListener('mouseleave', startAutoScroll);
+  }
+  setLang('uz');
+});
+</script>
+</body>
+</html>
